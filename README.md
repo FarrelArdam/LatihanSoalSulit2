@@ -13,4 +13,5 @@ hasil
 hasil [i][j] = matriksA [i][j] + matriksB [i][j]
 
 Hasil penjumlahan ditampilkan dalam bentuk matriks.
-<img width="1913" height="1076" alt="Screenshot 2025-11-03 143049" src="https://github.com/user-attachments/assets/21b7a2bf-6464-46b2-8fde-8aa05f70b76f" />
+
+<img width="1919" height="1075" alt="Screenshot 2025-11-03 143849" src="https://github.com/user-attachments/assets/4d7f18ac-9a03-4471-8f4b-e32ff76c4919" />
